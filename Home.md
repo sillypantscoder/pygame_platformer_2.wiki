@@ -1,0 +1,3 @@
+Welcome to the pygame_platformer_2 wiki!
+
+Nothing here yet...
